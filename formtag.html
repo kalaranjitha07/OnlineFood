@@ -1,0 +1,74 @@
+<html>
+<head>
+<title>Food Ordering System</title>
+</head>
+<body>
+
+
+<center>
+<table border="1" cellpadding="10" width="450">
+<tr><td>
+
+
+<h1>Online Food Ordering</h1>
+
+
+
+<form action="food_php.php" method="POST">
+
+
+<h2>Customer Details:</h2>
+
+
+Name:
+<input type="text" name="name" placeholder="Enter your name"><br><br>
+
+
+Email:
+<input type="email" name="email" placeholder="Enter your email"><br><br>
+
+
+Phone:
+<input type="text" name="phone" placeholder="Enter your number"><br><br>
+
+
+Address:
+<textarea name="address" placeholder="Enter your address"></textarea><br><br>
+
+
+<h2>Menu:</h2>
+<input type="checkbox" name="item1" value="Pizza"> Pizza - Qty:
+<input type="number" name="qty1" min="0" max="10" value="0"><br>
+
+
+<input type="checkbox" name="item2" value="Burger"> Burger - Qty:
+<input type="number" name="qty2" min="0" max="10" value="0"><br>
+
+
+<input type="checkbox" name="item3" value="Fries"> Fries - Qty:
+<input type="number" name="qty3" min="0" max="10" value="0"><br><br>
+
+
+<h2>Payment Method:</h2>
+<input type="radio" name="pay" value="Cash"> Cash on Delivery<br>
+<input type="radio" name="pay" value="Card"> Online Payment<br><br>
+
+
+<h2>Extra Notes:</h2>
+<textarea name="notes" placeholder="Any special instructions"></textarea><br><br>
+
+
+<input type="submit" name="submit" value="Place Order" style="background-color:green; color:white; padding:5px 12px;">
+<input type="reset" value="Clear Form" style="background-color:red; color:white; padding:5px 12px;">
+
+
+</form>
+
+
+</td></tr>
+</table>
+</center>
+
+
+</body>
+</html>
